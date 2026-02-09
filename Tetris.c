@@ -260,6 +260,7 @@ void draw(Tetris *game) {
 
     // Display score
     printf("Score: %d\n", game->score);
+    printf("Controls:\nLEFT=a\nRIGHT=d\nROTATE=w\nFAST DROP=s\n");
 
     // Reset color to default
     setConsoleColor(COLOR_WHITE);
@@ -291,8 +292,9 @@ int main() {
         moveDown(&game);
         checkLines(&game);
         draw(&game);
-        Sleep(500); // Control game speed
+        Sleep(250); // Control game speed
     }
 
     return 0;
 }
+
